@@ -34,6 +34,9 @@ DELETE_LANGS = ["es", "fr"]
 OTHER_PAGES = (["/about/", "/privacy/", "/terms/"] + [f"/{c}/{p}/" for c in LEGAL_LANGS for p in ("privacy", "terms")]
                + ["/delete-account/"] + [f"/{c}/delete-account/" for c in DELETE_LANGS] + ["/beta-agreement/"])
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.truckerpayprotector.app"
+# False until the founder says the app is public (Marge 2026-11-28, S-19): the listing is internal only, so the pages
+# show "play_soon" as plain text with no link, and the structured data has no install link. On launch day set True.
+PLAY_PUBLIC = False
 ACCOUNT_URL = "https://account.truckerpayprotector.com/"
 SITE = "https://truckerpayprotector.com"
 # The language tag share previews use (Open Graph "locale").
@@ -85,7 +88,9 @@ def json_ld(code, w):
             "inLanguage": LANGS, "publisher": {"@id": org["@id"]}}
     app = {"@type": "MobileApplication", "name": "Trucker Pay Protector", "operatingSystem": "Android",
            "applicationCategory": "BusinessApplication", "description": w["meta_desc"], "inLanguage": code if code in APP_LANGS else APP_LANGS,
-           "url": SITE + path_for(code), "installUrl": PLAY_URL, "publisher": {"@id": org["@id"]}}
+           "url": SITE + path_for(code), "publisher": {"@id": org["@id"]}}
+    if PLAY_PUBLIC:
+        app["installUrl"] = PLAY_URL
     faq = {"@type": "FAQPage", "@id": SITE + path_for(code) + "#faq", "inLanguage": code,
            "mainEntity": [{"@type": "Question", "name": q,
                            "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a))}}
@@ -120,7 +125,8 @@ def build(code, all_words):
     )
     # No aria-label: a screen reader says the words on the badge, so what is heard matches what is seen.
     rep["play_badge"] = (f'<a class="play" href="{PLAY_URL}">{PLAY_ICON}'
-                         f'<span><small>{e(w["play_small"])}</small> <b lang="en" dir="ltr">Google Play</b></span></a>')
+                         f'<span><small>{e(w["play_small"])}</small> <b lang="en" dir="ltr">Google Play</b></span></a>'
+                         if PLAY_PUBLIC else f'<p class="soon">{e(w["play_soon"])}</p>')
     rep["og_locale"] = "\n".join(
         [f'<meta property="og:locale" content="{OG_LOCALE[code]}">']
         + [f'<meta property="og:locale:alternate" content="{OG_LOCALE[c]}">' for c in LANGS if c != code]
