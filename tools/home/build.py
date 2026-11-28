@@ -5,11 +5,9 @@ Run from the repo root:  python3 tools/home/build.py
 Writes index.html (English) and es/, pa/, ru/, ar/ index.html, plus sitemap.xml and llms.txt (the plain fact
 sheet for AI assistants, from llms.txt in this folder). Change words in the .json files, not the .html.
 
-The app's own languages are APP_LANGS below. The French home page (tools/home/fr.json) is held for the February
-launch (founder 2026-11-28 06:48:39Z): add "fr" to LANGS then. The pages only say the app is in French once "fr"
-is in APP_LANGS. Add it only when French is in READY (the app's src/i18n/index.ts) on the commit
-the store build is made from. Until then every page lists five languages ("priv_4"), and the French page says the
-app is not in French yet. With "fr" in APP_LANGS every page uses its six language line ("priv_4_six").
+The app's own languages are APP_LANGS below. French is on in this build (founder 2026-11-28 20:03:13Z "French and
+everything needs to go live in this current build", and 20:24:37Z "All votes approved" for the French home page now).
+Every page uses its six language line ("priv_4_six") while "fr" is in APP_LANGS.
 
 The use case video: the "See it work" part is left out of a language's page until that language has its own
 video file, assets/video/use-case-<lang>.mp4, and its still picture, assets/video/use-case-<lang>.jpg. The words
@@ -22,8 +20,8 @@ import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 HERE = pathlib.Path(__file__).resolve().parent
-LANGS = ["en", "es", "pa", "ru", "ar"]
-# The languages the app itself offers. See the note at the top before adding "fr".
+LANGS = ["en", "es", "pa", "ru", "ar", "fr"]
+# The languages the app itself offers.
 APP_LANGS = ["en", "es", "pa", "ru", "ar", "fr"]
 LANG_NAMES_EN = {"en": "English", "es": "Spanish", "fr": "French", "pa": "Punjabi", "ru": "Russian", "ar": "Arabic"}
 # Pages that are not built here but belong in the site map, in this order.
