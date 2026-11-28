@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="/assets/pages.css?v=2026-11-18b">
+<link rel="stylesheet" href="/assets/pages.css?v=2026-11-28">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the main part</a>
@@ -50,7 +50,7 @@
     <h1>Privacy Policy</h1>
     <p class="meta">Effective date: <span>November 28, 2026</span></p>
     <p class="langs"><a href="/privacy/" lang="en" hreflang="en" aria-current="page">English</a><a href="/fr/privacy/" lang="fr" hreflang="fr">Français</a><a href="/es/privacy/" lang="es" hreflang="es">Español</a></p>
-    <p class="inshort" style="font-size:17px;line-height:1.5;margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)">In short: we never sell your info or show ads, and you can delete your account any time. The full policy is below.</p>
+    <p class="inshort" style="font-size:1.0625rem;line-height:1.5;margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)">In short: we never sell your info or show ads, and you can delete your account any time. The full policy is below.</p>
   </header>
 
   <div class="doc">
@@ -87,7 +87,7 @@
       <p><strong>1.2 Location</strong><br>If you allow location access, the App reads your phone's precise location once, at the moment you tap to log an event, to fill in where the event happened. We store that location and the place name with the event. To turn the reading into a place name, your phone's built-in map service (Google on Android, Apple on iPhone) receives the location. The App does not read your location in the background, when the App is closed, or between events, and it does not record your route. You can deny or turn off location access in your phone's settings at any time. The App still works, and you can type places in yourself.</p>
       <p><strong>1.3 Subscription information</strong><br>Subscriptions are sold through the app store you use: Google Play on Android or the Apple App Store on iPhone. We receive your subscription status, plan, trial and renewal dates, and a purchase identifier from that app store, through our subscription service provider, RevenueCat. To send your billing emails in your language and under your country's rules, we also keep your app language, the price the app store showed you when you bought, your app store account's country (U.S., Canada or Mexico), and a record of each billing email we sent. We get the country from the app store, never from your location. These are deleted with your account. We never receive your card number or other payment details. Google or Apple handles those.</p>
       <p><strong>1.4 Technical information</strong><br>When you use the App we receive basic technical information needed to run it securely, such as your device model, operating system version, App version, and error and crash reports. A crash report holds the type of error, technical details of where the App failed, and your account ID, so we can fix the bug. It doesn't include your pay records, documents, messages or location. To stop fake apps and automated abuse, the App may also ask Google Play Integrity (through Firebase App Check) to confirm that a request comes from our real App on a real device. Our servers (Google Firebase) automatically log IP addresses, request times and the result of that device check, for security and to limit abuse. We don't use advertising IDs (such as Android's Advertising ID or Apple's IDFA), we don't track you across other companies' apps or websites, and we don't use ad or marketing trackers in the App or on our website. If you allow notifications, we keep a push token for your phone, so we can send you notices like a support request. It holds no pay records.</p>
-      <p id="pay-report"><strong>1.5 Driver pay report (optional)</strong><br>Our driver pay report shows how often and by how much drivers' paychecks differ from their pay plans. The App asks you once, on a card after you set up the App or after a paycheck check, whether you want to join it. "Yes, count me in" and "No thanks" are the same size. <strong>It's off unless you tap Yes</strong>, and saying no changes nothing else in the App. You can turn it on or off any time in <strong>More &gt; Profile &gt; Privacy</strong>. Turning it off deletes the summaries you sent.</p>
+      <p id="pay-report"><strong>1.5 Driver pay report (optional)</strong><br>Our driver pay report shows how often and by how much drivers' paychecks differ from their pay plans. The App asks you once, on a card after you set up the App or after a paycheck check, whether you want to join it. "Yes, count me in" and "No thanks" are the same size. <strong>It's off unless you tap Yes</strong>, and saying no changes nothing else in the App. You can turn it on or off any time in <strong>More &gt; Settings &gt; Profile &gt; Privacy</strong>. Turning it off deletes the summaries you sent.</p>
       <p>While it's on, each paycheck check you run sends us a short summary:</p>
       <ul>
         <li>whether you're a company driver or owner-operator, the month of the pay period, and the money your pay is in (U.S. dollars, Canadian dollars or Mexican pesos);</li>
@@ -130,12 +130,13 @@
 
     <section>
       <h2>4. AI features (Anthropic)</h2>
-      <p>The App uses AI in four places:</p>
+      <p>The App uses AI in five places:</p>
       <ul>
         <li><strong>Document reading.</strong> When you ask the App, or our account website, to read a document or a form, our server sends that document (or the relevant pages).</li>
         <li><strong>Ask Mr. Pay, the AI pay chat (once called Gut Check).</strong> When you ask a question, our server sends your question and a short written summary of your own pay plan and the pay period you're asking about, including short quotes from your own pay documents, load numbers, place, customer and terminal names, and notes you wrote on those days. It does <strong>not</strong> send whole documents or photos.</li>
         <li><strong>Paycheck review.</strong> When you tap "Review my paycheck", our server sends the differences the App found on that paycheck, your pay plan's rules, the few lines of your own pay documents that bear on them, and any notes you wrote on the days or pay changes you want asked about. Before your notes are sent, the App swaps out the names of your employer, terminal, places and brokers that it knows. It does <strong>not</strong> send whole documents, photos or your name.</li>
         <li><strong>Mr. Pay's read.</strong> When you open a week's read, our server sends the dates of that week. For that week, last week and your average week, it sends your pay item names and totals, how many days you worked, and counts like "16 hours" or "3 loads". It also sends how much of your pay may still change, and your app language. It does <strong>not</strong> send your log entries, places or papers.</li>
+        <li><strong>Your boss's answer.</strong> When you paste your boss's written answer to have it read, the App first hides the names, email addresses, phone numbers, street addresses and ID numbers it finds, and cuts the sign-off. Our server then sends that answer and your open questions. Pay amounts stay, because they are the answer.</li>
       </ul>
       <p>In each case the data goes to Anthropic, the company that makes the Claude AI models, through Anthropic's business API. Anthropic processes it only to return the result to us, as our service provider. Under Anthropic's commercial terms, Anthropic does not use this data to train its models, and it keeps API data for no more than 30 days, except where the law requires longer or where Anthropic's automated safety systems flag content for review (in which case it may be kept up to 2 years). Only use these features for information you are comfortable sending to our service provider.</p>
       <p><strong>Support.</strong> When you send a problem report or a message to us, our support desk may use Anthropic's AI to sort it and draft a reply. Every reply is written or approved, and sent, by a person. Under Anthropic's commercial terms, Anthropic does not use this data to train its models.</p>
@@ -184,8 +185,8 @@
         <li>delete your account and data: in the App at <strong>More &gt; Delete my account</strong>, or on the web at <a href="/delete-account/">truckerpayprotector.com/delete-account</a>, or by emailing us;</li>
         <li>turn off location in your phone settings;</li>
         <li>turn notifications off any time in your phone settings;</li>
-        <li>turn the driver pay report on or off in More &gt; Profile &gt; Privacy;</li>
-        <li>turn news emails on or off in More &gt; Profile &gt; Privacy, or leave the waitlist, using the link in any of those emails or by emailing us. Account, sign-in, backup, billing and policy emails still come while you have an account; and</li>
+        <li>turn the driver pay report on or off in More &gt; Settings &gt; Profile &gt; Privacy;</li>
+        <li>turn news emails on or off in More &gt; Settings &gt; Profile &gt; Privacy, or leave the waitlist, using the link in any of those emails or by emailing us. Account, sign-in, backup, billing and policy emails still come while you have an account; and</li>
         <li>ask us what information we have about you, or ask us to correct it.</li>
       </ul>
       <p>Some state laws (for example, in California, Colorado, Connecticut, Florida, Minnesota, Oregon, Texas and Virginia) give residents specific privacy rights, such as the right to access, correct, delete or get a copy of their data, and to opt out of sale, targeted advertising and profiling. We don't sell data, do targeted advertising or make decisions about you by profiling, and we offer the rights above to everyone. To make a request, email <span>support@truckerpayprotector.com</span> from your account email. We'll answer within 20 business days. If we deny your request, you can appeal by replying to our answer with "Appeal" in the subject line. We'll respond to an appeal within 60 days. We won't treat you differently for using your privacy rights.</p>

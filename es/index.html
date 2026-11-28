@@ -2,7 +2,7 @@
 <html lang="es" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; manifest-src 'self'; script-src 'self'; base-uri 'none'; form-action https://us-central1-trucker-pay-protect.cloudfunctions.net">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; manifest-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Trucker Pay Protector: Revise cada cheque con su propio plan de pago</title>
 <meta name="description" content="Una app para Android que revisa cada talón de pago o liquidación con sus propios papeles de pago. Para choferes de compañía y dueños-operadores. Hecha por un chofer de ruta larga.">
@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=2026-11-21b">
+<link rel="stylesheet" href="/assets/site.css?v=2026-11-28">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://truckerpayprotector.com/#company", "name": "Trucker Pay Protector LLC", "url": "https://truckerpayprotector.com/", "logo": "https://truckerpayprotector.com/icon-512.png", "email": "support@truckerpayprotector.com"}, {"@type": "WebSite", "@id": "https://truckerpayprotector.com/#site", "name": "Trucker Pay Protector", "url": "https://truckerpayprotector.com/", "inLanguage": ["en", "es", "pa", "ru", "ar"], "publisher": {"@id": "https://truckerpayprotector.com/#company"}}, {"@type": "MobileApplication", "name": "Trucker Pay Protector", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "description": "Una app para Android que revisa cada talón de pago o liquidación con sus propios papeles de pago. Para choferes de compañía y dueños-operadores. Hecha por un chofer de ruta larga.", "inLanguage": "es", "url": "https://truckerpayprotector.com/es/", "installUrl": "https://play.google.com/store/apps/details?id=com.truckerpayprotector.app", "publisher": {"@id": "https://truckerpayprotector.com/#company"}}, {"@type": "FAQPage", "@id": "https://truckerpayprotector.com/es/#faq", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Esto es consejo legal, de impuestos o de nómina?", "acceptedAnswer": {"@type": "Answer", "text": "No. La app le muestra lo que dicen sus papeles y lo que dice su talón de pago. Si algo se ve muy mal, hable con su oficina de nómina, la oficina de trabajo del lugar donde trabaja o un abogado."}}, {"@type": "Question", "name": "¿Me promete que voy a recibir dinero?", "acceptedAnswer": {"@type": "Answer", "text": "No. Le muestra qué líneas no cuadran, y de dónde salió cada número. No presenta nada ni llama a nadie por usted."}}, {"@type": "Question", "name": "¿Mi empleador o transportista va a saber que la uso?", "acceptedAnswer": {"@type": "Answer", "text": "No por nosotros. Nunca contactamos a su empleador, a su transportista ni a su compañía de nómina. Solo compartimos lo que usted decida mandar."}}, {"@type": "Question", "name": "¿Hay una app para iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Todavía no. Por ahora la app es para teléfonos Android. La app para iPhone llegará pronto."}}, {"@type": "Question", "name": "¿Para quién es?", "acceptedAnswer": {"@type": "Answer", "text": "Para choferes de compañía y dueños-operadores, arrendados o con su propia autoridad. La app le pregunta cuál es usted cuando la configura."}}, {"@type": "Question", "name": "¿Venden mi información o la usan para anuncios?", "acceptedAnswer": {"@type": "Answer", "text": "No. No vendemos su información, no mostramos anuncios y no usamos su pago para perfiles de anuncios. Lea más en nuestra Política de privacidad."}}, {"@type": "Question", "name": "¿Cómo borro mi cuenta?", "acceptedAnswer": {"@type": "Answer", "text": "Puede borrarla en la app, en Más > Borrar mi cuenta. También puede usar nuestra página para borrar la cuenta."}}, {"@type": "Question", "name": "¿Cómo consigo ayuda?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbanos a support@truckerpayprotector.com."}}]}]}</script>
 </head>
 <body>
@@ -101,7 +101,7 @@
   <div class="shots">
     <figure class="shot">
       <div class="bezel"><img src="/assets/app/today-night.webp" alt="Pantalla de la app, en inglés: el día de hoy, con un botón grande para salir de la parada y el pago del día hasta ahora." width="540" height="1145" loading="lazy"></div>
-      <figcaption><b>Anote su día con un toque.</b><span>Cada parada, espera y carga, con su hora al momento.</span></figcaption>
+      <figcaption><b>Anote su día con un toque.</b><span>Cada parada, espera y carga, con su hora al momento. Toque solo cuando esté detenido.</span></figcaption>
     </figure>
     <figure class="shot">
       <div class="bezel"><img src="/assets/app/why-night.webp" alt="Pantalla de la app, en inglés: &quot;¿Por qué?&quot;. Muestra la cuenta de una línea de pago y las palabras del plan de pago." width="540" height="1145" loading="lazy"></div>
@@ -170,7 +170,7 @@
 <footer><div class="in">
   <img class="footlogo" src="/assets/lockup-night.svg" alt="" width="92" height="30" loading="lazy">
   <p>Trucker Pay Protector revisa su pago con sus propios papeles. No es consejo legal, de impuestos ni de nómina. Los registros de su empleador o de su agente son los oficiales.</p>
-  <p>Las páginas legales se ofrecen en español y en inglés. Los Términos incluyen un acuerdo de arbitraje. Si vive en Canadá o México, lea la sección 18A.</p>
+  <p>Las páginas legales se ofrecen en español, inglés y francés. Los Términos incluyen un acuerdo de arbitraje. Si vive en Canadá o México, lea la sección 18A.</p>
   <p class="row"><a href="/about/">Nuestra historia</a><a href="/es/privacy/">Política de privacidad</a><a href="/es/terms/">Términos de servicio</a><a href="/es/delete-account/">Borrar su cuenta</a><a href="mailto:support@truckerpayprotector.com">Ayuda</a></p>
   <p class="tm">Google Play y el logo de Google Play son marcas de Google LLC. iPhone es una marca de Apple Inc.</p>
   <p class="tm">© 2026 Trucker Pay Protector LLC</p>

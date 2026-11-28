@@ -38,7 +38,7 @@
   "inside_kicker": "Dentro de la app",
   "inside_h": "La app real. Datos solo para fines de demostración.",
   "shot1_h": "Anote su día con un toque.",
-  "shot1_p": "Cada parada, espera y carga, con su hora al momento.",
+  "shot1_p": "Cada parada, espera y carga, con su hora al momento. Toque solo cuando esté detenido.",
   "shot1_alt": "Pantalla de la app, en inglés: el día de hoy, con un botón grande para salir de la parada y el pago del día hasta ahora.",
   "shot2_h": "Toque \"¿Por qué?\" en una línea.",
   "shot2_p": "Vea la cuenta, y la línea en sus papeles cuando los agregue.",
@@ -144,7 +144,7 @@
   "foot_terms": "Términos de servicio",
   "foot_delete": "Borrar su cuenta",
   "foot_help": "Ayuda",
-  "legal_note": "Las páginas legales se ofrecen en español y en inglés. Los Términos incluyen un acuerdo de arbitraje. Si vive en Canadá o México, lea la sección 18A.",
+  "legal_note": "Las páginas legales se ofrecen en español, inglés y francés. Los Términos incluyen un acuerdo de arbitraje. Si vive en Canadá o México, lea la sección 18A.",
   "tm_line": "Google Play y el logo de Google Play son marcas de Google LLC. iPhone es una marca de Apple Inc.",
   "skip": "Ir a la parte principal"
 }
