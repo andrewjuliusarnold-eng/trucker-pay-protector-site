@@ -20,8 +20,9 @@ def main_of(path):
 
 def frame(m):
     """The tags that hold the page together, without links, bold, line breaks or language marks."""
+    m = re.sub(r'<input type="hidden"[^>]*>', "", m)   # the form's language field (lang=es), not page structure
     m = re.sub(r"<(/?)(span|a|strong|br)\b[^>]*>", "", m)
-    return [re.sub(r' (lang|hreflang|aria-current|href)="[^"]*"', "", t) for t in re.findall(r"</?[a-z0-9]+(?: [^>]*)?>", m)]
+    return [re.sub(r' (lang|hreflang|aria-current|href|placeholder)="[^"]*"', "", t) for t in re.findall(r"</?[a-z0-9]+(?: [^>]*)?>", m)]
 
 
 def numbers(inner):
@@ -31,10 +32,12 @@ def numbers(inner):
 
 
 bad = 0
-for page in ("privacy", "terms"):
+# The delete-account page is in Spanish first; French joins it with the French home page in February (Marge 2026-11-28).
+PAGES = {"privacy": ("fr", "es"), "terms": ("fr", "es"), "delete-account": ("es",)}
+for page, langs in PAGES.items():
     en = main_of(f"{page}/index.html")
     en_parts = [m.group(3) for m in PART.finditer(en) if "langs" not in m.group(2)]
-    for lang in ("fr", "es"):
+    for lang in langs:
         tr = main_of(f"{lang}/{page}/index.html")
         tr_parts = [m.group(3) for m in PART.finditer(tr) if "langs" not in m.group(2)]
         problems = []

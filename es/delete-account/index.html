@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; manifest-src 'self'; script-src 'self'; base-uri 'none'; form-action https://us-central1-trucker-pay-protect.cloudfunctions.net">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Borrar su cuenta: Trucker Pay Protector</title>
+<meta name="description" content="Puede borrar su cuenta de Trucker Pay Protector y sus datos en cualquier momento, tenga o no la app instalada.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="Trucker Pay Protector">
+<meta property="og:title" content="Borrar su cuenta: Trucker Pay Protector">
+<meta property="og:description" content="Puede borrar su cuenta de Trucker Pay Protector y sus datos en cualquier momento, tenga o no la app instalada.">
+<meta property="og:image" content="https://truckerpayprotector.com/assets/social-plum-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://truckerpayprotector.com/es/delete-account/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://truckerpayprotector.com/assets/social-plum-1200x630.png">
+<link rel="icon" href="/favicon.svg?v=plum2" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=plum2" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=plum2" sizes="48x48" type="image/png">
+<link rel="icon" href="/icon-192.png?v=plum2" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=plum2">
+<link rel="canonical" href="https://truckerpayprotector.com/es/delete-account/">
+<link rel="alternate" hreflang="en" href="https://truckerpayprotector.com/delete-account/">
+<link rel="alternate" hreflang="es" href="https://truckerpayprotector.com/es/delete-account/">
+<link rel="alternate" hreflang="x-default" href="https://truckerpayprotector.com/delete-account/">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/assets/pages.css?v=2026-11-18">
+</head>
+<body class="narrow">
+<a class="skip" href="#main">Ir a la parte principal</a>
+<div class="wrap">
+
+  <nav>
+    <a class="brand" href="/es/" aria-label="Trucker Pay Protector">
+      <img src="/assets/lockup-night.svg" alt="Trucker Pay Protector" width="110" height="36">
+    </a>
+    <div class="navlinks"><a href="/es/">Inicio</a><a href="/es/privacy/">Privacidad</a><a href="/es/terms/">Términos</a><a class="login" href="https://account.truckerpayprotector.com/">Entrar</a></div>
+  </nav>
+
+  <main id="main">
+  <header class="page">
+    <h1>Borrar su cuenta</h1>
+    <p class="meta">Trucker Pay Protector, de Trucker Pay Protector LLC</p>
+  </header>
+
+  <div class="doc">
+
+    <p>Puede borrar su cuenta de Trucker Pay Protector y sus datos en cualquier momento, tenga o no la app instalada.</p>
+
+    <section>
+      <h2>Opción 1: En la app</h2>
+      <p>Abra Trucker Pay Protector y vaya a <strong>Más &gt; Borrar mi cuenta</strong>. Confirme, y su cuenta queda programada para borrarse enseguida. Esto también borra todo lo que la app guardó en ese teléfono.</p>
+    </section>
+
+    <section>
+      <h2>Opción 2: Por correo electrónico (sin la app)</h2>
+      <p>¿Ya no tiene la app o prefiere no abrirla? Escriba su correo electrónico abajo. Le enviaremos un enlace para borrar su cuenta. Sirve por 24 horas.</p>
+      <form id="delete-form" class="emailbox" method="POST" action="https://us-central1-trucker-pay-protect.cloudfunctions.net/requestAccountDeletion">
+        <input type="hidden" name="lang" value="es">
+        <label for="delete-email" class="sr-only">Correo electrónico</label>
+        <input type="email" id="delete-email" name="email" required placeholder="usted@ejemplo.com" autocomplete="email">
+        <button type="submit">Enviarme el enlace</button>
+      </form>
+      <p>¿Prefiere escribirnos? Envíe un correo a <a class="addr" href="mailto:support@truckerpayprotector.com?subject=Borrar%20mi%20cuenta">support@truckerpayprotector.com</a> con el asunto <strong>Borrar mi cuenta</strong> y el correo electrónico que usa su cuenta.</p>
+      <p>Borrar por correo electrónico o con el formulario de arriba no borra la app de su teléfono. Desinstálela para quitar lo que haya ahí.</p>
+    </section>
+
+    <section>
+      <h2>Qué se borra</h2>
+      <p>En los dos casos, esto es lo que pasa:</p>
+      <ul>
+        <li>Su cuenta, los eventos que registró, su plan de pago, los documentos que subió y los lugares que registró se borran de nuestros sistemas activos <strong>en un plazo de 30 días</strong>.</li>
+        <li>Las copias en los sistemas de respaldo se sobrescriben <strong>en un plazo de 100 días</strong>.</li>
+        <li>Los reportes de problemas y las solicitudes de ayuda que nos envió no se quitan cuando borra su cuenta. Se quedan en nuestro sistema de soporte hasta por lo menos 90 días después de cerrar la solicitud, y luego los borramos. Para que borremos uno antes, escriba a <a href="mailto:support@truckerpayprotector.com">support@truckerpayprotector.com</a>.</li>
+        <li>Guardamos un registro de que la cuenta existió y se borró, y los registros de suscripción o de transacciones que la ley nos pide guardar para impuestos y contabilidad (hasta 7 años). Se guardan solo para eso.</li>
+        <li>Borrar su cuenta <strong>no</strong> cancela una suscripción. Cancélela por separado en su tienda de apps (Google Play o el App Store de Apple), o use el enlace de suscripción de la app, que lo lleva ahí.</li>
+      </ul>
+      <p>Todos los detalles están en nuestro <a href="/es/privacy/">Aviso de privacidad</a> y en los <a href="/es/terms/">Términos de servicio</a>.</p>
+    </section>
+
+    <p class="note">¿No sabe si tiene una cuenta? Escriba al correo de arriba y lo revisamos.</p>
+
+  </div>
+
+  </main>
+
+  <footer>
+    <p class="row"><a href="/es/">Inicio</a><a href="/about/" hreflang="en">Nuestra historia</a><a href="/es/privacy/">Política de privacidad</a><a href="/es/terms/">Términos de servicio</a><a href="/es/delete-account/">Borrar su cuenta</a><a href="mailto:support@truckerpayprotector.com">Ayuda</a></p>
+    <p class="tm">© 2026 Trucker Pay Protector LLC</p>
+  </footer>
+
+</div>
+</body>
+</html>
