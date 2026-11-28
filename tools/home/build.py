@@ -122,6 +122,8 @@ def build(code, all_words):
         for c in LANGS
     )
     # No aria-label: a screen reader says the words on the badge, so what is heard matches what is seen.
+    # French puts a no-break space before a colon (Marge): "Langue : Français" for screen readers.
+    rep["colon"] = "\u00a0:" if code == "fr" else ":"
     rep["play_badge"] = (f'<a class="play" href="{PLAY_URL}">{PLAY_ICON}'
                          f'<span><small>{e(w["play_small"])}</small> <b lang="en" dir="ltr">Google Play</b></span></a>'
                          if PLAY_PUBLIC else f'<p class="soon">{e(w["play_soon"])}</p>')
