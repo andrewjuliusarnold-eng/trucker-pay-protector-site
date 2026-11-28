@@ -20,11 +20,12 @@
 ## Price
 
 - Free, with or without a subscription: one-tap logging, today's pay, this week's pay, your last pay period's total, backup, and a copy of your data.
-- Paid plans add paystub checks, "Why?" on pay lines, the plan built from papers, and an AI helper. Settlement checks and the escrow tracker are in the owner-operator plan. Company driver plan and owner-operator plan, each with a 30-day free trial for new subscribers, paid through Google Play. Prices at launch: https://truckerpayprotector.com/#pricing
+- Paid plans add paystub checks, "Why?" on pay lines, the plan built from papers, and an AI helper. Settlement checks and the escrow tracker are in the owner-operator plan. Company driver plan and owner-operator plan, each with a 30-day free trial for new subscribers, paid through Google Play. Current prices: https://truckerpayprotector.com/#pricing
 
 ## Links
 
 - Home: https://truckerpayprotector.com/
+- Google Play: https://play.google.com/store/apps/details?id=com.truckerpayprotector.app
 - Our story: https://truckerpayprotector.com/about/
 - Privacy: https://truckerpayprotector.com/privacy/
 - Guide: How to check your trucking paystub, line by line: https://truckerpayprotector.com/guides/check-your-paystub/
