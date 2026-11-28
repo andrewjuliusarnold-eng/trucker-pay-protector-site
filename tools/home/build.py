@@ -29,8 +29,8 @@ LANG_NAMES_EN = {"en": "English", "es": "Spanish", "fr": "French", "pa": "Punjab
 # Pages that are not built here but belong in the site map, in this order.
 # Languages that have their own privacy and terms pages (/fr/privacy/ and so on). The rest link to the English ones.
 LEGAL_LANGS = ["fr", "es"]
-# Languages that have their own delete-account page. French joins with the French home page in February (Marge 11-28).
-DELETE_LANGS = ["es"]
+# Languages that have their own delete-account page (French with Build 47, founder 2026-11-28 20:03:13Z).
+DELETE_LANGS = ["es", "fr"]
 OTHER_PAGES = (["/about/", "/privacy/", "/terms/"] + [f"/{c}/{p}/" for c in LEGAL_LANGS for p in ("privacy", "terms")]
                + ["/delete-account/"] + [f"/{c}/delete-account/" for c in DELETE_LANGS] + ["/beta-agreement/"])
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.truckerpayprotector.app"

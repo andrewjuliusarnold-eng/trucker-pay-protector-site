@@ -32,8 +32,8 @@ def numbers(inner):
 
 
 bad = 0
-# The delete-account page is in Spanish first; French joins it with the French home page in February (Marge 2026-11-28).
-PAGES = {"privacy": ("fr", "es"), "terms": ("fr", "es"), "delete-account": ("es",)}
+# The delete-account page is in English, Spanish and French (French goes live in Build 47, founder 2026-11-28 20:03:13Z).
+PAGES = {"privacy": ("fr", "es"), "terms": ("fr", "es"), "delete-account": ("fr", "es")}
 for page, langs in PAGES.items():
     en = main_of(f"{page}/index.html")
     en_parts = [m.group(3) for m in PART.finditer(en) if "langs" not in m.group(2)]
