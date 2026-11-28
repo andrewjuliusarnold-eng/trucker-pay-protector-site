@@ -11,6 +11,11 @@ lines right under each other stay on their own lines, and "[Get it on Google Pla
 Every word here is public: it goes to the legal check before it is published.
 """
 import html, json, pathlib, re
+import importlib.util as _ilu, sys
+sys.dont_write_bytecode = True  # no __pycache__ in the site
+_spec = _ilu.spec_from_file_location("home_build", pathlib.Path(__file__).resolve().parents[1] / "home" / "build.py")
+_home = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_home)
+PLAY_PUBLIC = _home.PLAY_PUBLIC  # one switch for the home and guide pages
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 HERE = pathlib.Path(__file__).resolve().parent
@@ -120,7 +125,9 @@ def blocks(text):
             start = "" if first == 1 else f' start="{first}"'
             out.append(f"      <ol{start}>\n" + "".join(f"        <li>{inline(ln.split('. ', 1)[1])}</li>\n" for ln in lines) + "      </ol>")
         elif lines == ["[Get it on Google Play]"]:
-            out.append(f'      <p><a class="btn" href="{PLAY_URL}">Get it on Google Play</a></p>')
+            # Until the app is public (S-19, Marge 2026-11-28): plain text, no link. The switch is PLAY_PUBLIC in tools/home/build.py.
+            out.append(f'      <p><a class="btn" href="{PLAY_URL}">Get it on Google Play</a></p>' if PLAY_PUBLIC
+                       else '      <p>Coming soon to Google Play.</p>')
         else:
             assert not any(ln.startswith(("#", "- ", "[")) for ln in lines), lines
             out.append("      <p>" + "<br>\n      ".join(inline(ln) for ln in lines) + "</p>")
