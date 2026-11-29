@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; manifest-src 'self'; script-src 'self'; base-uri 'none'; form-action https://us-central1-trucker-pay-protect.cloudfunctions.net">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Supprimer votre compte : Trucker Pay Protector</title>
+<meta name="description" content="Vous pouvez supprimer votre compte Trucker Pay Protector et vos données en tout temps, que l'application soit installée ou non.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="Trucker Pay Protector">
+<meta property="og:title" content="Supprimer votre compte : Trucker Pay Protector">
+<meta property="og:description" content="Vous pouvez supprimer votre compte Trucker Pay Protector et vos données en tout temps, que l'application soit installée ou non.">
+<meta property="og:image" content="https://truckerpayprotector.com/assets/social-plum-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://truckerpayprotector.com/fr/delete-account/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://truckerpayprotector.com/assets/social-plum-1200x630.png">
+<link rel="icon" href="/favicon.svg?v=plum2" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=plum2" sizes="any">
+<link rel="icon" href="/favicon-48.png?v=plum2" sizes="48x48" type="image/png">
+<link rel="icon" href="/icon-192.png?v=plum2" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=plum2">
+<link rel="canonical" href="https://truckerpayprotector.com/fr/delete-account/">
+<link rel="alternate" hreflang="en" href="https://truckerpayprotector.com/delete-account/">
+<link rel="alternate" hreflang="fr" href="https://truckerpayprotector.com/fr/delete-account/">
+<link rel="alternate" hreflang="es" href="https://truckerpayprotector.com/es/delete-account/">
+<link rel="alternate" hreflang="x-default" href="https://truckerpayprotector.com/delete-account/">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/assets/pages.css?v=2026-11-28">
+</head>
+<body class="narrow">
+<a class="skip" href="#main">Aller à la partie principale</a>
+<div class="wrap">
+
+  <nav>
+    <a class="brand" href="/fr/" aria-label="Trucker Pay Protector">
+      <img src="/assets/lockup-night.svg" alt="Trucker Pay Protector" width="110" height="36">
+    </a>
+    <div class="navlinks"><a href="/fr/">Accueil</a><a href="/fr/privacy/">Confidentialité</a><a href="/fr/terms/">Conditions</a><a class="login" href="https://account.truckerpayprotector.com/">Se connecter</a></div>
+  </nav>
+
+  <main id="main">
+  <header class="page">
+    <h1>Supprimer votre compte</h1>
+    <p class="meta">Trucker Pay Protector, par Trucker Pay Protector LLC</p>
+    <p class="langs"><a href="/delete-account/" lang="en" hreflang="en">English</a><a href="/es/delete-account/" lang="es" hreflang="es">Español</a><a href="/fr/delete-account/" lang="fr" hreflang="fr" aria-current="page">Français</a></p>
+  </header>
+
+  <div class="doc">
+
+    <p>Vous pouvez supprimer votre compte Trucker Pay Protector et vos données en tout temps, que l'application soit installée ou non.</p>
+
+    <section>
+      <h2>Option 1 : Dans l'application</h2>
+      <p>Ouvrez Trucker Pay Protector, puis allez à <strong>Plus &gt; Supprimer mon compte</strong>. Confirmez, et la suppression de votre compte est prévue tout de suite. Cela efface aussi tout ce que l'application a enregistré sur ce téléphone.</p>
+    </section>
+
+    <section>
+      <h2>Option 2 : Sur cette page (sans l'application)</h2>
+      <p>Vous n'avez plus l'application, ou vous préférez ne pas l'ouvrir ? Entrez votre courriel ci-dessous. Nous vous enverrons un lien pour supprimer votre compte. Il fonctionne pendant 24 heures.</p>
+      <form id="delete-form" class="emailbox" method="POST" action="https://us-central1-trucker-pay-protect.cloudfunctions.net/requestAccountDeletion">
+        <input type="hidden" name="lang" value="fr">
+        <label for="delete-email" class="sr-only">Adresse courriel</label>
+        <input type="email" id="delete-email" name="email" required placeholder="vous@exemple.com" autocomplete="email">
+        <button type="submit">M'envoyer le lien</button>
+      </form>
+      <p>Vous préférez nous écrire ? Envoyez un courriel à <a class="addr" href="mailto:support@truckerpayprotector.com?subject=Supprimer%20mon%20compte">support@truckerpayprotector.com</a> avec l'objet <strong>Supprimer mon compte</strong> et l'adresse courriel de votre compte.</p>
+      <p>Supprimer par courriel ou avec le formulaire ci-dessus n'efface pas l'application sur votre téléphone. Désinstallez-la pour retirer ce qui s'y trouve.</p>
+    </section>
+
+    <section>
+      <h2>Ce qui est supprimé</h2>
+      <p>Dans les deux cas, voici ce qui se passe :</p>
+      <ul>
+        <li>Votre compte, les événements enregistrés, votre plan de paye, les documents téléversés et les lieux enregistrés sont supprimés de nos systèmes actifs <strong>dans un délai de 30 jours</strong>.</li>
+        <li>Les copies dans nos systèmes de sauvegarde sont écrasées <strong>dans un délai de 100 jours</strong>.</li>
+        <li>Les signalements de problème et les demandes d'aide que vous nous avez envoyés ne sont pas retirés quand vous supprimez votre compte. Ils restent dans notre système de soutien au moins 90 jours après la fermeture de la demande, puis nous les supprimons. Pour en faire supprimer un plus tôt, écrivez à <a href="mailto:support@truckerpayprotector.com">support@truckerpayprotector.com</a>.</li>
+        <li>Nous gardons une trace que le compte a existé et a été supprimé, ainsi que les dossiers d'abonnement ou de transactions que nous devons garder pour les impôts et la comptabilité (jusqu'à 7 ans). Ils sont gardés seulement à cette fin.</li>
+        <li>Supprimer votre compte <strong>n'annule pas</strong> un abonnement. Annulez-le séparément dans votre boutique d'applications (Google Play ou l'App Store d'Apple), ou utilisez le lien d'abonnement de l'application, qui vous y amène.</li>
+      </ul>
+      <p>Tous les détails sont dans notre <a href="/fr/privacy/">Politique de confidentialité</a> et nos <a href="/fr/terms/">Conditions d'utilisation</a>.</p>
+    </section>
+
+    <p class="note">Vous ne savez pas si vous avez un compte ? Écrivez à l'adresse ci-dessus et nous vérifierons.</p>
+
+  </div>
+
+  </main>
+
+  <footer>
+    <p class="row"><a href="/fr/">Accueil</a><a href="/about/" hreflang="en">Notre histoire</a><a href="/fr/privacy/">Politique de confidentialité</a><a href="/fr/terms/">Conditions d'utilisation</a><a href="/fr/delete-account/">Supprimer votre compte</a><a href="mailto:support@truckerpayprotector.com">Aide</a></p>
+    <p class="tm">© 2026 Trucker Pay Protector LLC</p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -5,11 +5,9 @@ Run from the repo root:  python3 tools/home/build.py
 Writes index.html (English) and es/, pa/, ru/, ar/ index.html, plus sitemap.xml and llms.txt (the plain fact
 sheet for AI assistants, from llms.txt in this folder). Change words in the .json files, not the .html.
 
-The app's own languages are APP_LANGS below. The French home page (tools/home/fr.json) is held for the February
-launch (founder 2026-11-28 06:48:39Z): add "fr" to LANGS then. The pages only say the app is in French once "fr"
-is in APP_LANGS. Add it only when French is in READY (the app's src/i18n/index.ts) on the commit
-the store build is made from. Until then every page lists five languages ("priv_4"), and the French page says the
-app is not in French yet. With "fr" in APP_LANGS every page uses its six language line ("priv_4_six").
+The app's own languages are APP_LANGS below. French is on in this build (founder 2026-11-28 20:03:13Z "French and
+everything needs to go live in this current build", and 20:24:37Z "All votes approved" for the French home page now).
+Every page uses its six language line ("priv_4_six") while "fr" is in APP_LANGS.
 
 The use case video: the "See it work" part is left out of a language's page until that language has its own
 video file, assets/video/use-case-<lang>.mp4, and its still picture, assets/video/use-case-<lang>.jpg. The words
@@ -22,18 +20,21 @@ import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 HERE = pathlib.Path(__file__).resolve().parent
-LANGS = ["en", "es", "pa", "ru", "ar"]
-# The languages the app itself offers. See the note at the top before adding "fr".
-APP_LANGS = ["en", "es", "pa", "ru", "ar"]
+LANGS = ["en", "es", "pa", "ru", "ar", "fr"]
+# The languages the app itself offers.
+APP_LANGS = ["en", "es", "pa", "ru", "ar", "fr"]
 LANG_NAMES_EN = {"en": "English", "es": "Spanish", "fr": "French", "pa": "Punjabi", "ru": "Russian", "ar": "Arabic"}
 # Pages that are not built here but belong in the site map, in this order.
 # Languages that have their own privacy and terms pages (/fr/privacy/ and so on). The rest link to the English ones.
 LEGAL_LANGS = ["fr", "es"]
-# Languages that have their own delete-account page. French joins with the French home page in February (Marge 11-28).
-DELETE_LANGS = ["es"]
+# Languages that have their own delete-account page (French with Build 47, founder 2026-11-28 20:03:13Z).
+DELETE_LANGS = ["es", "fr"]
 OTHER_PAGES = (["/about/", "/privacy/", "/terms/"] + [f"/{c}/{p}/" for c in LEGAL_LANGS for p in ("privacy", "terms")]
                + ["/delete-account/"] + [f"/{c}/delete-account/" for c in DELETE_LANGS] + ["/beta-agreement/"])
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.truckerpayprotector.app"
+# False until the founder says the app is public (Marge 2026-11-28, S-19): the listing is internal only, so the pages
+# show "play_soon" as plain text with no link, and the structured data has no install link. On launch day set True.
+PLAY_PUBLIC = False
 ACCOUNT_URL = "https://account.truckerpayprotector.com/"
 SITE = "https://truckerpayprotector.com"
 # The language tag share previews use (Open Graph "locale").
@@ -85,7 +86,9 @@ def json_ld(code, w):
             "inLanguage": LANGS, "publisher": {"@id": org["@id"]}}
     app = {"@type": "MobileApplication", "name": "Trucker Pay Protector", "operatingSystem": "Android",
            "applicationCategory": "BusinessApplication", "description": w["meta_desc"], "inLanguage": code if code in APP_LANGS else APP_LANGS,
-           "url": SITE + path_for(code), "installUrl": PLAY_URL, "publisher": {"@id": org["@id"]}}
+           "url": SITE + path_for(code), "publisher": {"@id": org["@id"]}}
+    if PLAY_PUBLIC:
+        app["installUrl"] = PLAY_URL
     faq = {"@type": "FAQPage", "@id": SITE + path_for(code) + "#faq", "inLanguage": code,
            "mainEntity": [{"@type": "Question", "name": q,
                            "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a))}}
@@ -119,8 +122,11 @@ def build(code, all_words):
         for c in LANGS
     )
     # No aria-label: a screen reader says the words on the badge, so what is heard matches what is seen.
+    # French puts a no-break space before a colon (Marge): "Langue : Français" for screen readers.
+    rep["colon"] = "\u00a0:" if code == "fr" else ":"
     rep["play_badge"] = (f'<a class="play" href="{PLAY_URL}">{PLAY_ICON}'
-                         f'<span><small>{e(w["play_small"])}</small> <b lang="en" dir="ltr">Google Play</b></span></a>')
+                         f'<span><small>{e(w["play_small"])}</small> <b lang="en" dir="ltr">Google Play</b></span></a>'
+                         if PLAY_PUBLIC else f'<p class="soon">{e(w["play_soon"])}</p>')
     rep["og_locale"] = "\n".join(
         [f'<meta property="og:locale" content="{OG_LOCALE[code]}">']
         + [f'<meta property="og:locale:alternate" content="{OG_LOCALE[c]}">' for c in LANGS if c != code]

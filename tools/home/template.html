@@ -2,7 +2,7 @@
 <html lang="{{lang}}" dir="{{dir}}">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:;{{csp_media}} manifest-src 'self'; script-src 'self'; base-uri 'none'; form-action https://us-central1-trucker-pay-protect.cloudfunctions.net">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:;{{csp_media}} manifest-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{{title}}</title>
 <meta name="description" content="{{meta_desc}}">
@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=2026-11-21b">
+<link rel="stylesheet" href="/assets/site.css?v=2026-11-28">
 <script type="application/ld+json">{{json_ld}}</script>
 </head>
 <body>
@@ -48,7 +48,7 @@
         <a href="#how">{{nav_how}}</a><a href="#pricing">{{nav_pricing}}</a><a href="#faq">{{nav_faq}}</a><a href="/about/">{{nav_story}}</a>
       </div>
       <details class="lang">
-        <summary><span class="vh">{{lang_label}}: </span>{{lang_name}}</summary>
+        <summary><span class="vh">{{lang_label}}{{colon}} </span>{{lang_name}}</summary>
         <ul>{{lang_links}}</ul>
       </details>
       <a class="login" href="{{account_url}}">{{nav_login}}</a>

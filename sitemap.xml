@@ -7,6 +7,7 @@
     <xhtml:link rel="alternate" hreflang="pa" href="https://truckerpayprotector.com/pa/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://truckerpayprotector.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://truckerpayprotector.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://truckerpayprotector.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://truckerpayprotector.com/"/>
   </url>
   <url>
@@ -16,6 +17,7 @@
     <xhtml:link rel="alternate" hreflang="pa" href="https://truckerpayprotector.com/pa/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://truckerpayprotector.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://truckerpayprotector.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://truckerpayprotector.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://truckerpayprotector.com/"/>
   </url>
   <url>
@@ -25,6 +27,7 @@
     <xhtml:link rel="alternate" hreflang="pa" href="https://truckerpayprotector.com/pa/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://truckerpayprotector.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://truckerpayprotector.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://truckerpayprotector.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://truckerpayprotector.com/"/>
   </url>
   <url>
@@ -34,6 +37,7 @@
     <xhtml:link rel="alternate" hreflang="pa" href="https://truckerpayprotector.com/pa/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://truckerpayprotector.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://truckerpayprotector.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://truckerpayprotector.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://truckerpayprotector.com/"/>
   </url>
   <url>
@@ -43,6 +47,17 @@
     <xhtml:link rel="alternate" hreflang="pa" href="https://truckerpayprotector.com/pa/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://truckerpayprotector.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://truckerpayprotector.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://truckerpayprotector.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://truckerpayprotector.com/"/>
+  </url>
+  <url>
+    <loc>https://truckerpayprotector.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://truckerpayprotector.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://truckerpayprotector.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://truckerpayprotector.com/pa/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://truckerpayprotector.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://truckerpayprotector.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://truckerpayprotector.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://truckerpayprotector.com/"/>
   </url>
   <url>
@@ -71,6 +86,9 @@
   </url>
   <url>
     <loc>https://truckerpayprotector.com/es/delete-account/</loc>
+  </url>
+  <url>
+    <loc>https://truckerpayprotector.com/fr/delete-account/</loc>
   </url>
   <url>
     <loc>https://truckerpayprotector.com/beta-agreement/</loc>

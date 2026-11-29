@@ -15,6 +15,7 @@
   "h1_b": "su propio plan de pago.",
   "lede": "Agregue sus papeles de pago una sola vez. Después, la app revisa cada talón de pago por usted, línea por línea.",
   "play_small": "DISPONIBLE EN",
+  "play_soon": "Muy pronto en Google Play.",
   "apple_title": "iPhone",
   "apple_soon": "Próximamente",
   "trial_line": "30 días de prueba gratis para suscriptores nuevos. Cancele cuando quiera en su tienda de apps.",
@@ -38,7 +39,7 @@
   "inside_kicker": "Dentro de la app",
   "inside_h": "La app real. Datos solo para fines de demostración.",
   "shot1_h": "Anote su día con un toque.",
-  "shot1_p": "Cada parada, espera y carga, con su hora al momento.",
+  "shot1_p": "Cada parada, espera y carga, con su hora al momento. Toque solo cuando esté detenido.",
   "shot1_alt": "Pantalla de la app, en inglés: el día de hoy, con un botón grande para salir de la parada y el pago del día hasta ahora.",
   "shot2_h": "Toque \"¿Por qué?\" en una línea.",
   "shot2_p": "Vea la cuenta, y la línea en sus papeles cuando los agregue.",
@@ -51,7 +52,7 @@
     "Tiempo de espera y demora",
     "Por hora y horas extra",
     "Porcentaje de la carga",
-    "Descanso fuera y avería",
+    "Descanso fuera de casa y avería",
     "Descuentos y depósito",
     "Combustible y adelantos"
   ],
@@ -138,13 +139,13 @@
     ]
   ],
   "cta_h": "Revise su próximo cheque.",
-  "foot_line": "Trucker Pay Protector revisa su pago con sus propios papeles. No es consejo legal, de impuestos ni de nómina. Los registros de su empleador o de su agente son los oficiales.",
+  "foot_line": "Trucker Pay Protector revisa su pago con sus propios papeles. No es consejo legal, de impuestos ni de nómina. Los registros de su empleador o de su bróker son los oficiales.",
   "foot_story": "Nuestra historia",
   "foot_privacy": "Política de privacidad",
   "foot_terms": "Términos de servicio",
   "foot_delete": "Borrar su cuenta",
   "foot_help": "Ayuda",
-  "legal_note": "Las páginas legales se ofrecen en español y en inglés. Los Términos incluyen un acuerdo de arbitraje. Si vive en Canadá o México, lea la sección 18A.",
+  "legal_note": "Las páginas legales se ofrecen en español, inglés y francés. Los Términos incluyen un acuerdo de arbitraje. Si vive en Canadá o México, lea la sección 18A.",
   "tm_line": "Google Play y el logo de Google Play son marcas de Google LLC. iPhone es una marca de Apple Inc.",
   "skip": "Ir a la parte principal"
 }
